@@ -1,0 +1,20 @@
+{
+  "name": "colorhash",
+  "package": "colorhash",
+  "version": "1.0.0",
+  "title": "مكتبة colorhash — مكتبة colorhash للغة APL للغة APL",
+  "description": "مكتبة colorhash للغة APL. كلمات عربية للغة APL تلف حزمة colorhash.",
+  "entry": "colorhash_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "colorhash"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "colorhash"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-colorhash"
+}
